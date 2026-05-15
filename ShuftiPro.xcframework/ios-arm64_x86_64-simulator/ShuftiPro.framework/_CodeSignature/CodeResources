@@ -18,7 +18,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		sNB4LlygWq1nkfhQcsehzQT+Uxs=
+		CcgX2C8UYg3m0qszBLDbxCwnckw=
 		</data>
 		<key>CameraInstruction.storyboardc/CameraInstructionViewController.nib</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>DataLoadingScreen.storyboardc/yNj-G0-2LL-view-E8v-Hc-GEB.nib</key>
 		<data>
-		wF8HCSBPxZpFCMASpoTc0wdLvbE=
+		rTojdJ3Ez+UL3M0QUy64kkuqShU=
 		</data>
 		<key>DateSelectTableViewCell.nib</key>
 		<data>
@@ -146,7 +146,7 @@
 		</data>
 		<key>Headers/ShuftiPro-Swift.h</key>
 		<data>
-		nJDcJ2DH/JhJZh09UUadkWT6CdQ=
+		W9Ftg3ORmAObqpkW566hKUOfiQU=
 		</data>
 		<key>Headers/ShuftiPro.h</key>
 		<data>
@@ -170,7 +170,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3EBzxsuEl5gduEezMQDiLV8lIp0=
+		95H3etCeWw2rlSvnqYHVFCgWjk4=
 		</data>
 		<key>InternetIssuePopUp.nib</key>
 		<data>
@@ -218,7 +218,7 @@
 		</data>
 		<key>Modules/ShuftiPro.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		X2gEixFFihSqyvm/UoAeeogH02s=
+		DEZSi5cVL2pOg3w/DKSeaOEJhhE=
 		</data>
 		<key>Modules/ShuftiPro.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -234,11 +234,11 @@
 		</data>
 		<key>Modules/ShuftiPro.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Oyj6GscGG1dLDQ1F7OgaG6Pct7E=
+		GmbCmTH9CWXctjS/TQ7/xK8koqw=
 		</data>
 		<key>Modules/ShuftiPro.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		X2gEixFFihSqyvm/UoAeeogH02s=
+		DEZSi5cVL2pOg3w/DKSeaOEJhhE=
 		</data>
 		<key>Modules/ShuftiPro.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -254,7 +254,7 @@
 		</data>
 		<key>Modules/ShuftiPro.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wV6Syq/rKzwWEQsHnmBkI2bKVno=
+		GP90BxYHek/YfhNxFmA3AxNhcxo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -370,7 +370,7 @@
 		</data>
 		<key>ProofCapturing.storyboardc/yNj-G0-2LL-view-E8v-Hc-GEB.nib</key>
 		<data>
-		p6tGU1JuhNZ5MS57ZsCLWcaH+SY=
+		s4K1tpnfh/Be+Z31DZhX47RoxnY=
 		</data>
 		<key>ProofPreview.storyboardc/Info.plist</key>
 		<data>
@@ -760,7 +760,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LmB94LDENw99jXyQUZAxe8nCLuWRtPqON2eTmc/eyHI=
+			oiDbw6sMOHFF94KvGiIuckmntzyT22+j4Y01uUlLhWM=
 			</data>
 		</dict>
 		<key>CameraInstruction.storyboardc/CameraInstructionViewController.nib</key>
@@ -809,7 +809,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ub5aQKs5Rd/fj4mcypTI9GfAnCoqNW8FJlHTICkBXHM=
+			KEsZfVQleUSAAIW0NWcZ7IndchNntTWKQdYvBwCIAdU=
 			</data>
 		</dict>
 		<key>DateSelectTableViewCell.nib</key>
@@ -984,7 +984,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pafEO5fK8XPgfN33d8rY3IhbpskWpJofDPWTq3mHSBY=
+			tsp9OJnKrb0Nec1oEQqOE6lkZKFc98f2A2uBvR9PJgs=
 			</data>
 		</dict>
 		<key>Headers/ShuftiPro.h</key>
@@ -1103,7 +1103,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZqdUPPrFqPTFWCfAeAqhgBXIT6UvQspozbqnT805aWI=
+			m/7CX41wc4RIVbzfSb7KnWpseAtJN+Oe/jtmmka23Ok=
 			</data>
 		</dict>
 		<key>Modules/ShuftiPro.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -1131,14 +1131,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vJvMSOa5iMbSJL+ckw1Xn542ijt5yChE35XJrBDyL4E=
+			tIZ6XamGe89IHZigBNkqNJYPTMIsLERAk411/qYfcBw=
 			</data>
 		</dict>
 		<key>Modules/ShuftiPro.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZqdUPPrFqPTFWCfAeAqhgBXIT6UvQspozbqnT805aWI=
+			m/7CX41wc4RIVbzfSb7KnWpseAtJN+Oe/jtmmka23Ok=
 			</data>
 		</dict>
 		<key>Modules/ShuftiPro.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -1166,7 +1166,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z+9faekQhteiRgJGnwnZkIWtlWinAtipPaY6Xv4dSMg=
+			5Ey/UCQckknoV8jMhet53Wfz3iqZNcOBeHfG5nCDY4k=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -1369,7 +1369,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ee5PH3Af0OZTcx5xThDKjFNFOvnziB8Caj9eJT5ybgY=
+			UxNV53WDULfz2+5ejAaLO4tGn0qijoFLI5i2+O2NEhw=
 			</data>
 		</dict>
 		<key>ProofPreview.storyboardc/Info.plist</key>

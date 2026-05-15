@@ -3927,6 +3927,13 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ShuftiPro"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -5411,7 +5418,7 @@
       "kind": "StringLiteral",
       "offset": 766,
       "length": 7,
-      "value": "\"1.0.0\""
+      "value": "\"1.0.1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Desktop\/ios-onsite-sdk\/ShuftiPro\/ShuftiProBundel\/ShuftiPro.swift",
@@ -6564,7 +6571,7 @@
     {
       "filePath": "\/Users\/emaantahir\/Desktop\/ios-onsite-sdk\/ShuftiPro\/UserScreens\/ProofCapturing\/ViewModel\/ProofCapturingViewModel.swift",
       "kind": "FloatLiteral",
-      "offset": 55697,
+      "offset": 56229,
       "length": 3,
       "value": "0.0"
     },
@@ -6662,14 +6669,14 @@
     {
       "filePath": "\/Users\/emaantahir\/Desktop\/ios-onsite-sdk\/ShuftiPro\/Utilities\/ProofTypeManager\/ProofsTypeManager.swift",
       "kind": "StringLiteral",
-      "offset": 9125,
+      "offset": 10176,
       "length": 35,
       "value": "\"backsideProofsProcessingCompleted\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Desktop\/ios-onsite-sdk\/ShuftiPro\/Utilities\/ProofTypeManager\/ProofsTypeManager.swift",
       "kind": "StringLiteral",
-      "offset": 9232,
+      "offset": 10283,
       "length": 36,
       "value": "\"addressPresenceProcessingCompleted\""
     },
@@ -7334,7 +7341,7 @@
     {
       "filePath": "\/Users\/emaantahir\/Desktop\/ios-onsite-sdk\/ShuftiPro\/UserScreens\/Result\/ViewModel\/ResultViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 40577,
+      "offset": 40635,
       "length": 2,
       "value": "10"
     },
@@ -12633,1036 +12640,1057 @@
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4134,
+      "offset": 4140,
+      "length": 16,
+      "value": "\"backArrowBlack\""
+    },
+    {
+      "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 4288,
       "length": 13,
       "value": "\"backChevron\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4285,
+      "offset": 4439,
       "length": 16,
       "value": "\"backIDTemplate\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4444,
+      "offset": 4598,
       "length": 19,
       "value": "\"background_checks\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4593,
+      "offset": 4747,
       "length": 12,
       "value": "\"bahrainID1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4735,
+      "offset": 4889,
       "length": 12,
       "value": "\"bahrainID2\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4877,
+      "offset": 5031,
       "length": 12,
       "value": "\"bahrainID3\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5019,
+      "offset": 5173,
       "length": 12,
       "value": "\"bahrainID4\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5161,
+      "offset": 5315,
       "length": 12,
       "value": "\"bahrainID5\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5319,
+      "offset": 5473,
       "length": 21,
       "value": "\"bank_letter_receipt\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5477,
+      "offset": 5631,
       "length": 16,
       "value": "\"bank_statement\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5636,
+      "offset": 5790,
       "length": 19,
       "value": "\"birth_certificate\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5781,
+      "offset": 5935,
       "length": 10,
       "value": "\"blueTick\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5917,
+      "offset": 6071,
       "length": 10,
       "value": "\"calender\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6057,
+      "offset": 6211,
       "length": 12,
       "value": "\"cameraIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6201,
+      "offset": 6355,
       "length": 13,
       "value": "\"captureIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6345,
+      "offset": 6499,
       "length": 15,
       "value": "\"checkBoxImage\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6488,
+      "offset": 6642,
       "length": 11,
       "value": "\"checkDark\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6631,
+      "offset": 6785,
       "length": 13,
       "value": "\"cloudUpload\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6768,
+      "offset": 6922,
       "length": 9,
       "value": "\"consent\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6903,
+      "offset": 7057,
       "length": 10,
       "value": "\"consent1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7039,
+      "offset": 7193,
       "length": 10,
       "value": "\"consent2\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7175,
+      "offset": 7329,
       "length": 10,
       "value": "\"consent3\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7321,
+      "offset": 7475,
       "length": 16,
       "value": "\"cpr_smart_card\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7495,
+      "offset": 7649,
       "length": 28,
       "value": "\"cpr_smart_card_reader_copy\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7673,
+      "offset": 7827,
       "length": 23,
       "value": "\"credit_card_statement\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7843,
+      "offset": 7997,
       "length": 22,
       "value": "\"credit_or_debit_card\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7997,
+      "offset": 8151,
       "length": 13,
       "value": "\"creditcard1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8142,
+      "offset": 8296,
       "length": 13,
       "value": "\"creditcard2\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8287,
+      "offset": 8441,
       "length": 13,
       "value": "\"creditcard3\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8432,
+      "offset": 8586,
       "length": 13,
       "value": "\"creditcard4\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8577,
+      "offset": 8731,
       "length": 13,
       "value": "\"creditcard5\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8718,
+      "offset": 8872,
       "length": 11,
       "value": "\"crossGray\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8855,
+      "offset": 9009,
       "length": 10,
       "value": "\"crossImg\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8987,
+      "offset": 9141,
       "length": 8,
       "value": "\"delete\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9119,
+      "offset": 9273,
       "length": 9,
       "value": "\"dobIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9254,
+      "offset": 9408,
       "length": 10,
       "value": "\"docInst1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9390,
+      "offset": 9544,
       "length": 10,
       "value": "\"docInst2\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9526,
+      "offset": 9680,
       "length": 10,
       "value": "\"docInst3\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9662,
+      "offset": 9816,
       "length": 10,
       "value": "\"docInst4\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9798,
+      "offset": 9952,
       "length": 10,
       "value": "\"docInst5\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9936,
+      "offset": 10090,
       "length": 11,
       "value": "\"docNumber\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10073,
+      "offset": 10227,
       "length": 10,
       "value": "\"document\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10217,
+      "offset": 10371,
       "length": 14,
       "value": "\"documentIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10364,
+      "offset": 10518,
       "length": 14,
       "value": "\"document_two\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10506,
+      "offset": 10660,
       "length": 11,
       "value": "\"downArrow\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10656,
+      "offset": 10810,
       "length": 17,
       "value": "\"driving_license\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10813,
+      "offset": 10967,
       "length": 17,
       "value": "\"drivinglicense1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10970,
+      "offset": 11124,
       "length": 17,
       "value": "\"drivinglicense2\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11127,
+      "offset": 11281,
       "length": 17,
       "value": "\"drivinglicense3\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11284,
+      "offset": 11438,
       "length": 17,
       "value": "\"drivinglicense4\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11441,
+      "offset": 11595,
       "length": 17,
       "value": "\"drivinglicense5\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11600,
+      "offset": 11754,
       "length": 18,
       "value": "\"dropDownLanguage\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11762,
+      "offset": 11916,
       "length": 20,
       "value": "\"e_commerce_receipt\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11900,
+      "offset": 12054,
       "length": 6,
       "value": "\"ekyc\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12048,
+      "offset": 12202,
       "length": 18,
       "value": "\"emailServiceIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12199,
+      "offset": 12353,
       "length": 14,
       "value": "\"email_verify\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12352,
+      "offset": 12506,
       "length": 17,
       "value": "\"employer_letter\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12495,
+      "offset": 12649,
       "length": 10,
       "value": "\"envelope\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12629,
+      "offset": 12783,
       "length": 9,
       "value": "\"explore\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12756,
+      "offset": 12910,
       "length": 6,
       "value": "\"face\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12890,
+      "offset": 13044,
       "length": 11,
       "value": "\"faceInst1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13029,
+      "offset": 13183,
       "length": 11,
       "value": "\"faceInst2\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13168,
+      "offset": 13322,
       "length": 11,
       "value": "\"faceInst3\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13327,
+      "offset": 13481,
       "length": 22,
       "value": "\"face_instruction_one\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13501,
+      "offset": 13655,
       "length": 24,
       "value": "\"face_instruction_three\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13673,
+      "offset": 13827,
       "length": 22,
       "value": "\"face_instruction_two\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13829,
+      "offset": 13983,
       "length": 14,
       "value": "\"flashDisable\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13975,
+      "offset": 14129,
       "length": 13,
       "value": "\"flashEnbale\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14128,
+      "offset": 14282,
       "length": 17,
       "value": "\"frontIDTemplate\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14275,
+      "offset": 14429,
       "length": 12,
       "value": "\"fullscreen\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14427,
+      "offset": 14581,
       "length": 17,
       "value": "\"glowingRedCross\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14584,
+      "offset": 14738,
       "length": 17,
       "value": "\"glowingTickIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14733,
+      "offset": 14887,
       "length": 13,
       "value": "\"handwritten\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14864,
+      "offset": 15018,
       "length": 6,
       "value": "\"hint\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14993,
+      "offset": 15147,
       "length": 9,
       "value": "\"id_card\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15128,
+      "offset": 15282,
       "length": 10,
       "value": "\"infoIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15272,
+      "offset": 15426,
       "length": 14,
       "value": "\"infoIconGrey\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15418,
+      "offset": 15572,
       "length": 13,
       "value": "\"infoWarning\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15578,
+      "offset": 15732,
       "length": 21,
       "value": "\"insurance_agreement\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15736,
+      "offset": 15890,
       "length": 16,
       "value": "\"insurance_card\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15893,
+      "offset": 16047,
       "length": 18,
       "value": "\"insurance_policy\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16055,
+      "offset": 16209,
       "length": 19,
       "value": "\"languageWorldIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16213,
+      "offset": 16367,
       "length": 17,
       "value": "\"lease_agreement\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16358,
+      "offset": 16512,
       "length": 11,
       "value": "\"lightbulb\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16495,
+      "offset": 16649,
       "length": 10,
       "value": "\"livehelp\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16637,
+      "offset": 16791,
       "length": 13,
       "value": "\"loaderSVGBG\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16768,
+      "offset": 16922,
       "length": 6,
       "value": "\"lock\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16900,
+      "offset": 17054,
       "length": 10,
       "value": "\"mailIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17067,
+      "offset": 17221,
       "length": 27,
       "value": "\"national_proof_of_address\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17230,
+      "offset": 17384,
       "length": 15,
       "value": "\"nophotography\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17371,
+      "offset": 17525,
       "length": 10,
       "value": "\"passport\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17509,
+      "offset": 17663,
       "length": 11,
       "value": "\"passport1\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17648,
+      "offset": 17802,
       "length": 11,
       "value": "\"passport2\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17787,
+      "offset": 17941,
       "length": 11,
       "value": "\"passport3\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17926,
+      "offset": 18080,
       "length": 11,
       "value": "\"passport4\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18065,
+      "offset": 18219,
       "length": 11,
       "value": "\"passport5\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18204,
+      "offset": 18380,
+      "length": 22,
+      "value": "\"passportBackTemplate\""
+    },
+    {
+      "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 18554,
+      "length": 23,
+      "value": "\"passportFrontTemplate\""
+    },
+    {
+      "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 18705,
       "length": 11,
       "value": "\"pauseIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18339,
+      "offset": 18840,
       "length": 9,
       "value": "\"pdfIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18470,
+      "offset": 18971,
       "length": 8,
       "value": "\"pencil\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18615,
+      "offset": 19116,
       "length": 16,
       "value": "\"pending_result\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18791,
+      "offset": 19292,
       "length": 28,
       "value": "\"permanent_residence_permit\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18939,
+      "offset": 19440,
       "length": 7,
       "value": "\"phone\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19090,
+      "offset": 19591,
       "length": 19,
       "value": "\"phoneSeriviceIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19237,
+      "offset": 19738,
       "length": 11,
       "value": "\"photoIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19374,
+      "offset": 19875,
       "length": 10,
       "value": "\"playIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19508,
+      "offset": 20009,
       "length": 9,
       "value": "\"printed\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19657,
+      "offset": 20158,
       "length": 18,
       "value": "\"proof_of_address\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19808,
+      "offset": 20309,
       "length": 14,
       "value": "\"property_tax\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19948,
+      "offset": 20449,
       "length": 10,
       "value": "\"question\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20094,
+      "offset": 20595,
       "length": 15,
       "value": "\"questionnaire\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20235,
+      "offset": 20736,
       "length": 10,
       "value": "\"radioOff\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20369,
+      "offset": 20870,
       "length": 9,
       "value": "\"radioOn\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20508,
+      "offset": 21009,
       "length": 12,
       "value": "\"reasonicon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20660,
+      "offset": 21161,
       "length": 17,
       "value": "\"recordVideoICon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20810,
+      "offset": 21311,
       "length": 14,
       "value": "\"refresh_icon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20961,
+      "offset": 21462,
       "length": 16,
       "value": "\"rent_agreement\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21115,
+      "offset": 21616,
       "length": 17,
       "value": "\"result_alert_bg\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21276,
+      "offset": 21777,
       "length": 20,
       "value": "\"retry_reason_arrow\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21427,
+      "offset": 21928,
       "length": 13,
       "value": "\"salary_slip\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21570,
+      "offset": 22071,
       "length": 12,
       "value": "\"scandelete\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21722,
+      "offset": 22223,
       "length": 17,
       "value": "\"shuftiLogoBlack\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21879,
+      "offset": 22380,
       "length": 17,
       "value": "\"shuftiLogoWhite\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22020,
+      "offset": 22521,
       "length": 9,
       "value": "\"smsIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22162,
+      "offset": 22663,
       "length": 14,
       "value": "\"study_permit\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22324,
+      "offset": 22825,
       "length": 21,
       "value": "\"supportedTypesArrow\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22470,
+      "offset": 22971,
       "length": 10,
       "value": "\"tax_bill\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22606,
+      "offset": 23107,
       "length": 10,
       "value": "\"tickIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22760,
+      "offset": 23261,
       "length": 19,
       "value": "\"uploadBackAddress\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22917,
+      "offset": 23418,
       "length": 16,
       "value": "\"uploadBackCard\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23077,
+      "offset": 23578,
       "length": 19,
       "value": "\"uploadBackDrvrLic\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23230,
+      "offset": 23731,
       "length": 14,
       "value": "\"uploadBackID\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23374,
+      "offset": 23875,
       "length": 12,
       "value": "\"uploadFace\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23532,
+      "offset": 24033,
       "length": 20,
       "value": "\"uploadFrontAddress\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23692,
+      "offset": 24193,
       "length": 17,
       "value": "\"uploadFrontCard\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23855,
+      "offset": 24356,
       "length": 20,
       "value": "\"uploadFrontDrvrLic\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24011,
+      "offset": 24512,
       "length": 15,
       "value": "\"uploadFrontID\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24164,
+      "offset": 24665,
       "length": 16,
       "value": "\"uploadPassport\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24330,
+      "offset": 24831,
       "length": 22,
       "value": "\"uploadPrintedConsent\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24502,
+      "offset": 25003,
       "length": 22,
       "value": "\"uploadWrittenConsent\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24650,
+      "offset": 25151,
       "length": 10,
       "value": "\"userIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24793,
+      "offset": 25294,
       "length": 14,
       "value": "\"utility_bill\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24935,
+      "offset": 25436,
       "length": 11,
       "value": "\"videoIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25070,
+      "offset": 25571,
       "length": 9,
       "value": "\"warning\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25212,
+      "offset": 25713,
       "length": 14,
       "value": "\"warning_icon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25360,
+      "offset": 25861,
       "length": 14,
       "value": "\"whatsappIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25510,
+      "offset": 26011,
       "length": 15,
       "value": "\"whileHelpIcon\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25663,
+      "offset": 26164,
       "length": 16,
       "value": "\"whiteBackArrow\""
     },
     {
       "filePath": "\/Users\/emaantahir\/Library\/Developer\/Xcode\/DerivedData\/ShuftiPro-ajprpyhhfujttyhgflshvixnpjoz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ShuftiPro\/IntermediateBuildFilesPath\/ShuftiPro.build\/Release-iphonesimulator\/ShuftiPro.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25810,
+      "offset": 26311,
       "length": 13,
       "value": "\"work_permit\""
     }
