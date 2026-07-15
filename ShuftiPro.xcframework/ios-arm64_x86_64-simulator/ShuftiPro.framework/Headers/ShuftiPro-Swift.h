@@ -847,6 +847,17 @@ SWIFT_CLASS("_TtC9ShuftiPro24GPSAddressViewController")
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 @end
 
+/// Reusable near-black background with radial green corner glows.
+/// Shared across Dark Mode screens (retry sheet, OCR preview, main loader)
+/// so there is a single gradient implementation rather than per-screen duplicates.
+SWIFT_CLASS("_TtC9ShuftiPro16GlowGradientView")
+@interface GlowGradientView : UIView
+- (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+- (void)drawRect:(CGRect)rect;
+- (void)layoutSubviews;
+@end
+
 @protocol UIViewControllerContextTransitioning;
 SWIFT_CLASS("_TtC9ShuftiPro23HalfSizeDismissAnimator")
 @interface HalfSizeDismissAnimator : NSObject <UIViewControllerAnimatedTransitioning>
@@ -3678,6 +3689,17 @@ SWIFT_CLASS("_TtC9ShuftiPro24GPSAddressViewController")
 - (void)internetConnectedAgain;
 - (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+@end
+
+/// Reusable near-black background with radial green corner glows.
+/// Shared across Dark Mode screens (retry sheet, OCR preview, main loader)
+/// so there is a single gradient implementation rather than per-screen duplicates.
+SWIFT_CLASS("_TtC9ShuftiPro16GlowGradientView")
+@interface GlowGradientView : UIView
+- (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+- (void)drawRect:(CGRect)rect;
+- (void)layoutSubviews;
 @end
 
 @protocol UIViewControllerContextTransitioning;
